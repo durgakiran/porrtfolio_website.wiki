@@ -1,1 +1,3 @@
-here goes list of resources
+**Here goes list of Resources**/
+
+1. Read this [blog](https://skillcrush.com/2014/05/06/essentials-great-web-portfolio/) on essentials of portfolio.
