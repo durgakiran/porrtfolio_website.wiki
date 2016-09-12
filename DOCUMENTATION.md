@@ -7,3 +7,7 @@ I have undergraduate degree in mechanical engineering and learning coding with b
 
 What are your goals and interests?
 I am startup enthusiast, I love reading books on business stories, technology and sustainable development. My goals  are to build online learning software for graduate courses and change the way education is taught in schools.
+
+
+[home page template](http://res.cloudinary.com/dkitegdjo/image/upload/v1473676963/Screenshot_5_fs0bdk.png)
+
